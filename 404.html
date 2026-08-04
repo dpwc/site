@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 · Page Not Found · De Paul Wellness Centre, Aluva</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <link rel="shortcut icon" href="/favicon.ico">
+    <meta name="description" content="Page not found — De Paul Wellness Centre, Aluva." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Mulish:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --evergreen: #16302a;
+            --evergreen-2: #1f4338;
+            --oat: #f4efe5;
+            --oat-deep: #ece4d4;
+            --surface: #fbf7ef;
+            --sage: #7e9885;
+            --sage-soft: #dfe6dc;
+            --honey: #bc7f37;
+            --honey-soft: #d9a655;
+            --clay: #a8856a;
+            --ink: #21302b;
+            --ink-soft: #54635c;
+            --bone: #f8f4ec;
+            --line: rgba(22, 48, 42, .14);
+            --shadow: 0 24px 60px -28px rgba(22, 48, 42, .35);
+            --shadow-soft: 0 14px 40px -24px rgba(22, 48, 42, .4);
+            --maxw: 1180px;
+            --ease: cubic-bezier(.22, .61, .36, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background: var(--oat);
+            color: var(--ink);
+            font-family: "Mulish", system-ui, sans-serif;
+            font-weight: 400;
+            font-size: 17px;
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: "Fraunces", Georgia, serif;
+            font-weight: 400;
+            line-height: 1.08;
+            letter-spacing: -.01em;
+            margin: 0;
+        }
+
+        p {
+            margin: 0 0 1.1em;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .wrap {
+            max-width: var(--maxw);
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* ---------- buttons ---------- */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .6em;
+            font-family: "Mulish", sans-serif;
+            font-weight: 600;
+            font-size: .95rem;
+            padding: .92em 1.6em;
+            border-radius: 100px;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition: transform .4s var(--ease), background .3s, box-shadow .4s, color .3s;
+            letter-spacing: .01em;
+        }
+
+        .btn--primary {
+            background: var(--honey);
+            color: #fff;
+            box-shadow: 0 14px 30px -14px rgba(188, 127, 55, .8);
+        }
+
+        .btn--primary:hover {
+            transform: translateY(-3px);
+            background: #a96f2c;
+            box-shadow: 0 22px 40px -16px rgba(188, 127, 55, .9);
+        }
+
+        .btn--ghost {
+            background: transparent;
+            color: var(--evergreen);
+            border-color: var(--line);
+        }
+
+        .btn--ghost:hover {
+            transform: translateY(-3px);
+            border-color: var(--evergreen);
+            background: rgba(22, 48, 42, .04);
+        }
+
+        .btn .arrow {
+            transition: transform .4s var(--ease);
+        }
+
+        .btn:hover .arrow {
+            transform: translateX(4px);
+        }
+
+        /* ---------- 404 hero ---------- */
+        .hero-404 {
+            position: relative;
+            padding: 0;
+            overflow: hidden;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex: 1;
+        }
+
+        .hero-404::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            background:
+                radial-gradient(120% 90% at 80% -10%, rgba(217, 166, 85, .22), transparent 55%),
+                radial-gradient(90% 80% at 0% 110%, rgba(126, 152, 133, .22), transparent 60%);
+        }
+
+        .hero-404-inner {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 640px;
+            padding: 60px 28px;
+        }
+
+        .error-number {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: clamp(6rem, 18vw, 12rem);
+            font-weight: 300;
+            line-height: .85;
+            color: var(--evergreen);
+            opacity: .12;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -55%);
+            pointer-events: none;
+            user-select: none;
+            z-index: 0;
+        }
+
+        .hero-404-inner .eyebrow {
+            font-family: "Mulish", sans-serif;
+            font-weight: 600;
+            font-size: .72rem;
+            letter-spacing: .28em;
+            text-transform: uppercase;
+            color: var(--honey);
+            display: inline-flex;
+            align-items: center;
+            gap: .7em;
+            margin: 0 0 1.4rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-404-inner .eyebrow::before {
+            content: "";
+            width: 26px;
+            height: 1px;
+            background: var(--honey);
+            opacity: .6;
+        }
+
+        .hero-404-inner h1 {
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            color: var(--evergreen);
+            margin-bottom: .6rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-404-inner h1 em {
+            font-style: italic;
+            color: var(--honey);
+        }
+
+        .hero-404-inner .lede {
+            font-size: 1.05rem;
+            color: var(--ink-soft);
+            max-width: 46ch;
+            margin: 0 auto 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-404-cta {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* subtle arch decoration */
+        .arch-deco {
+            position: absolute;
+            bottom: -60px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 320px;
+            height: 120px;
+            border-radius: 160px 160px 0 0;
+            border: 1px solid var(--line);
+            border-bottom: none;
+            opacity: .35;
+            pointer-events: none;
+        }
+
+        /* ---------- footer ---------- */
+        footer {
+            background: var(--evergreen);
+            color: rgba(248, 244, 236, .7);
+            padding: 60px 0 28px;
+        }
+
+        .foot-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+            gap: 36px;
+        }
+
+        .foot-brand .name {
+            font-family: "Fraunces";
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: .7rem;
+        }
+
+        .foot-brand p {
+            font-size: .88rem;
+            max-width: 32ch;
+            color: rgba(248, 244, 236, .6);
+        }
+
+        .foot-actions {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .foot-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .45em;
+            padding: .55em 1.1em;
+            border-radius: 100px;
+            font-size: .82rem;
+            font-weight: 600;
+            transition: transform .3s var(--ease), box-shadow .3s, background .3s;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .foot-btn--call {
+            background: var(--honey-soft);
+            color: #241a0a;
+        }
+
+        .foot-btn--call:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px -6px rgba(188, 127, 55, .6);
+            background: #e6b669;
+        }
+
+        .foot-btn--wa {
+            background: #25D366;
+            color: #fff;
+        }
+
+        .foot-btn--wa:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px -6px rgba(37, 211, 102, .5);
+            background: #20bd5a;
+        }
+
+        .foot-col h4 {
+            font-family: "Mulish";
+            font-weight: 700;
+            font-size: .76rem;
+            letter-spacing: .2em;
+            text-transform: uppercase;
+            color: var(--honey-soft);
+            margin-bottom: 1rem;
+        }
+
+        .foot-col a {
+            display: block;
+            font-size: .88rem;
+            color: rgba(248, 244, 236, .7);
+            margin-bottom: .6rem;
+            transition: color .3s, padding-left .3s;
+        }
+
+        .foot-col a:hover {
+            color: #fff;
+            padding-left: 5px;
+        }
+
+        .foot-bottom {
+            border-top: 1px solid rgba(248, 244, 236, .12);
+            margin-top: 48px;
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: .8rem;
+            color: rgba(248, 244, 236, .5);
+        }
+
+        /* ---------- reveal ---------- */
+        .reveal {
+            opacity: 0;
+            transform: translateY(26px);
+            transition: opacity .9s var(--ease), transform .9s var(--ease);
+        }
+
+        .reveal.in {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* ---------- responsive ---------- */
+        @media (max-width: 980px) {
+            .foot-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 680px) {
+            body {
+                font-size: 15px;
+            }
+
+            .foot-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-404-inner {
+                padding: 40px 20px;
+            }
+
+            .error-number {
+                font-size: clamp(5rem, 22vw, 10rem);
+            }
+
+            .arch-deco {
+                width: 220px;
+                height: 80px;
+                border-radius: 110px 110px 0 0;
+                bottom: -40px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== 404 HERO ===== -->
+    <section class="hero-404">
+        <span class="error-number" aria-hidden="true">404</span>
+        <div class="hero-404-inner reveal">
+            <span class="eyebrow">Oops, lost your way?</span>
+            <h1>Page <em>not</em> found</h1>
+            <p class="lede">It looks like the page you're looking for doesn't exist or has been moved. Let's get you
+                back to where you belong.</p>
+            <div class="hero-404-cta">
+                <a href="/" class="btn btn--primary">Back to Home <span class="arrow">→</span></a>
+                <a href="/contact/" class="btn btn--ghost">Contact Us</a>
+            </div>
+        </div>
+        <div class="arch-deco" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="wrap">
+            <div class="foot-grid">
+                <div class="foot-brand">
+                    <div class="name">De Paul Wellness Centre</div>
+                    <p>A Vincentian sanctuary of healing and growth in Aluva, Ernakulam, Kerala.</p>
+                    <div class="foot-actions">
+                        <a href="tel:+919633691339" class="foot-btn foot-btn--call">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z" />
+                            </svg>
+                            Call Now
+                        </a>
+                        <a href="https://wa.me/919526821793" target="_blank" class="foot-btn foot-btn--wa">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+                            </svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="foot-col">
+                    <h4>Quick Links</h4>
+                    <a href="/">Home</a>
+                    <a href="/services/">Services</a>
+                    <a href="/training/">Training</a>
+                    <a href="/blog/">Blog</a>
+                    <a href="/contact/">Contact</a>
+                </div>
+
+                <div class="foot-col">
+                    <h4>Services</h4>
+                    <a href="/services/">Individual Counselling</a>
+                    <a href="/services/">Family Therapy</a>
+                    <a href="/services/">Youth Guidance</a>
+                    <a href="/training/">Mindfulness Training</a>
+                </div>
+
+                <div class="foot-col">
+                    <h4>Visit Us</h4>
+                    <a href="https://maps.google.com" target="_blank">
+                        De Paul Wellness Centre<br>
+                        Aluva, Ernakulam<br>
+                        Kerala, India
+                    </a>
+                    <a href="mailto:info@depaulwellness.com">info@depaulwellness.com</a>
+                    <a href="tel:+919633691339">+91 96336 91339</a>
+                </div>
+            </div>
+
+            <div class="foot-bottom">
+                <span>&copy; 2025 De Paul Wellness Centre. All rights reserved.</span>
+                <span>Crafted with care in Aluva</span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal on load
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach((el, i) => {
+                setTimeout(() => el.classList.add('in'), 120 + i * 100);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
